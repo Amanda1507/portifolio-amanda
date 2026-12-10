@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Portfólio - Amanda Nunes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="portifolio.js" defer></script>
+</head>
+
+<body>
+
+    <div class="nav-container">
+        <nav>
+            <div class="logo">
+                <p>Amanda N.</p>
+            </div>
+
+            <div class="navPages">
+                <a href="../index.html">Início</a>
+                <a href="#sobre">Sobre mim</a>
+                <a href="../projetos.html">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div class="navRedesSociais">
+                <a href="https://github.com/Amanda1507" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/inx.mandy_/" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="amanda.nunes5@aluno.cps.sp.gov.br">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="hero" id="inicio">
+
+        <h1>Meus projetos e <span>aprendizados</span></h1>
+
+        <p>
+            Um pouco dos projetos que desenvolvi durante o 2º ano em
+            Técnico em Informática para Internet, na Etec Antônio Furlan.
+        </p>
+
+        <div class="repobox" id="repositorio">
+            <div>
+                <strong>Meu GitHub</strong>
+                <small>Confira meus códigos e projetos desenvolvidos.</small>
+            </div>
+
+            <a class="btn repo" href="https://github.com/Amanda1507" target="_blank" rel="noopener">
+                Abrir repositório
+            </a>
+        </div>
+
+    </header>
+
+    <section id="sobre" class="sobre">
+        <h2>Sobre mim</h2>
+
+        <p>
+            Sou estudante do curso Técnico em Informática para Internet
+            da Etec Antônio Furlan. Durante o curso, venho desenvolvendo
+            projetos utilizando diferentes tecnologias, principalmente
+            HTML, CSS, JavaScript e React Native.
+
+            Este portfólio reúne alguns dos trabalhos que realizei,
+            mostrando um pouco do que aprendi e das experiências que
+            tive durante esse tempo na escola.
+        </p>
+    </section>
+
+    <div class="filtros" id="projetos">
+        <button class="on" data-f="todos">Todos</button>
+        <button data-f="web">Desenvolvimento Web</button>
+        <button data-f="mobile">Aplicativos</button>
+        <button data-f="outros">Outros projetos</button>
+    </div>
+
+    <main class="lista">
+
+        <article class="proj" data-t="web">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-tron.png" alt="Página inicial do projeto TRON ARES">
+                </div>
+
+                <h2>Landing Page - TRON: ARES</h2>
+
+                <p>
+                    Desenvolvimento de uma página temática inspirada
+                    no filme, explorando identidade visual e interatividade.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="botoes-card">
+                    <button class="btn">Ver detalhes</button>
+
+                    <a href="https://amanda1507.github.io/desenvolvimento-landing-page/" class="btn acessar" target="_blank" rel="noopener">
+                        Acessar projeto
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Landing Page - TRON: ARES</h2>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="cols">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Desenvolver uma landing page inspirada no
+                                filme TRON: ARES, utilizando elementos
+                                visuais relacionados ao universo futurista
+                                da produção. O projeto busca apresentar
+                                informações sobre o filme de forma
+                                organizada e atrativa.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                HTML para estruturar o conteúdo, CSS
+                                para criar a identidade visual e JavaScript
+                                para adicionar funcionalidades e interações.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints altas">
+                                <img src="imgs/inicio-tron.png" alt="Página inicial">
+                                <img src="imgs/cadastro-tron.png" alt="cadastro">
+                                <img src="imgs/sobre-tron.png" alt="sobre">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Aprendi a trabalhar melhor com a organização
+                            de páginas, identidade visual e criação de
+                            elementos interativos.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Encontrar uma combinação entre o tema do filme
+                            e a organização dos elementos da página.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Realizando testes no CSS e ajustando os
+                            elementos até chegar ao resultado desejado.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="web">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-livly.png" alt="Página inicial do e-commerce">
+                </div>
+
+                <h2>Desenvolvimento de E-commerce</h2>
+
+                <p>
+                    Criação da estrutura de uma loja virtual, com
+                    identidade visual própria e páginas de navegação.
+                </p>
+
+                <div class="tags">
+                    <span>HTML5</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="botoes-card">
+    <button class="btn">Ver detalhes</button>
+
+    <a href="https://amanda1507.github.io/Livly---Projeto-Bimestral/"
+       class="btn acessar"
+       target="_blank"
+       rel="noopener">
+        Acessar projeto
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Desenvolvimento de E-commerce</h2>
+
+                    <div class="tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="cols largo">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Desenvolver a base de uma loja virtual,
+                                criando uma identidade visual própria
+                                e páginas para apresentar a empresa,
+                                seus produtos e as opções de contato
+                                e cadastro.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                HTML5 para a estrutura das páginas,
+                                CSS3 para a estilização e organização
+                                dos elementos e JavaScript para
+                                implementar validações e funcionalidades.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints altas">
+                                <img src="imgs/inicio-livly.png" alt="Página inicial">
+                                <img src="imgs/catalogo-livly.png" alt="Página de produtos">
+                                <img src="imgs/sobre-livly.png" alt="sobre">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Aprendi a estruturar um site com várias páginas,
+                            utilizar elementos semânticos e organizar
+                            informações em uma loja virtual.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Manter a organização e a identidade visual
+                            entre as diferentes páginas.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Reaproveitando estilos e mantendo uma estrutura
+                            semelhante entre as páginas.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="outros">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-gas.png" alt="Projeto Gastronômade">
+                </div>
+
+                <h2>Gastronômade</h2>
+
+                <p>
+                    Projeto de prototipo feito com o Figma com foco em
+                    apresentação de conteúdo gastronômico para APW.
+                </p>
+
+                <div class="tags">
+                    <span>Figma</span>
+
+                </div>
+
+<div class="botoes-card">
+    <button class="btn">Ver detalhes</button>
+
+    <a href="https://www.figma.com/proto/hnu1XBfD6fxzwufZOJC4dN/APW?node-id=131-2088&p=f&t=u3LXBvLiXFAbGvVX-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=662%3A1088&show-proto-sidebar=1"
+       class="btn acessar"
+       target="_blank"
+       rel="noopener">
+        Acessar projeto
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Gastronômade</h2>
+
+                    <div class="tags">
+                        <span>Figma</span>
+
+                    </div>
+
+                    <div class="cols">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Desenvolver um projeto web com temática
+                                gastronômica, trabalhando a apresentação
+                                das informações e a organização visual
+                                de uma página.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                Utilizei as ferramentas do Figma para desenvolver esse prototipo para as aulas de APW
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints">
+                                <img src="imgs/inicio2-gas.png" alt="Tela do projeto">
+                                <img src="imgs/paises-gas.png" alt="paises">
+                                <img src="imgs/receitas-gas.png" alt="receita">
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Desenvolvi conhecimentos de estruturação
+                            de páginas e organização visual de conteúdo.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Organizar os elementos e manter uma
+                            apresentação visual coerente.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Fazendo ajustes na estrutura e testando
+                            diferentes possibilidades de estilização.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="web">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-poli.png" alt="Quiz Caso Nº 539">
+                </div>
+
+                <h2>Quiz - Caso Nº 539</h2>
+
+                <p>
+                    Quiz interativo com temática investigativa,
+                    desenvolvido para trabalhar lógica e interação.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+<div class="botoes-card">
+    <button class="btn">Ver detalhes</button>
+
+    <a href="https://amanda1507.github.io/projeto-poligrafo/"
+       class="btn acessar"
+       target="_blank"
+       rel="noopener">
+        Acessar projeto
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Quiz - Caso Nº 539</h2>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="cols">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Criar um quiz com temática de investigação,
+                                apresentando perguntas e interações para
+                                envolver o usuário na experiência.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                HTML para a estrutura, CSS para a
+                                aparência do projeto e JavaScript
+                                para trabalhar a lógica das perguntas
+                                e respostas.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints">
+                                <img src="imgs/sorteio-poli.png" alt="sorteio">
+                                <img src="imgs/pergunta poligrafo.png" alt="Tela de perguntas">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Aprendi a trabalhar com condições,
+                            eventos e manipulação de elementos
+                            utilizando JavaScript.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Desenvolver a lógica das interações
+                            e organizar o funcionamento do quiz.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Testando as funcionalidades e corrigindo
+                            os comportamentos apresentados durante
+                            o desenvolvimento.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="mobile">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-livly2.png" alt="Aplicativo Livly">
+                </div>
+
+                <h2>Livly - Aplicativo de leitura</h2>
+
+                <p>
+                    Aplicativo voltado para estudantes que estão
+                    se preparando para os vestibulares.
+                </p>
+
+                <div class="tags">
+                    <span>React Native</span>
+                    <span>TypeScript</span>
+                    <span>Expo</span>
+                </div>
+
+<div class="botoes-card">
+    <button class="btn">Ver detalhes</button>
+
+    <a href="https://amanda1507.github.io/Livly---app---react-native/"
+       class="btn acessar"
+       target="_blank"
+       rel="noopener">
+        Acessar projeto
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Livly - Aplicativo de leitura</h2>
+
+                    <div class="tags">
+                        <span>React Native</span>
+                        <span>TypeScript</span>
+                        <span>Expo</span>
+                    </div>
+
+                    <div class="cols">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Desenvolver um aplicativo para auxiliar
+                                estudantes na preparação para os
+                                vestibulares por meio do acompanhamento
+                                de leituras obrigatórias.
+
+                                O aplicativo também possui espaço para
+                                produção de resenhas e redações sobre
+                                os livros, além de recursos relacionados
+                                à comunidade de leitores.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                React Native para o desenvolvimento
+                                da interface mobile, TypeScript para
+                                a programação e Expo para executar
+                                e organizar o aplicativo.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints altas">
+                                <img src="imgs/inicio-livly2.png" alt="Tela inicial do Livly">
+                                <img src="imgs/escrita-livly.png" alt="escrita">
+                                <img src="imgs/perfil-livly.png" alt="perfil">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Aprendi a desenvolver interfaces para
+                            aplicativos, trabalhar com componentes,
+                            navegação entre telas e organização
+                            de arquivos em um projeto React Native.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Organizar a estrutura do aplicativo,
+                            conectar as telas e fazer as funcionalidades
+                            funcionarem corretamente.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Dividindo o projeto em partes menores,
+                            testando cada funcionalidade e corrigindo
+                            os erros durante o desenvolvimento.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="outros">
+
+            <div class="card">
+
+                <div class="capa">
+                    <img src="imgs/inicio-spoti.png" alt="Aplicativo Livly">
+                </div>
+
+                <h2>Spotify - Aplicativo de Musica</h2>
+
+                <p>
+                    Projeto de prototipo feito com o Figma com foco em
+                    refazer o aplicativo do Spotify para Arte Digital.
+                </p>
+
+                <div class="tags">
+                    <span>Figma</span>
+                </div>
+
+<div class="botoes-card">
+    <button class="btn">Ver detalhes</button>
+
+    <a href="https://www.figma.com/proto/wGncYC6XdlQucYARgsyD9q/Untitled?t=ao022rQXKmy1AlGF-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=290-1714&starting-point-node-id=141%3A212"
+       class="btn acessar"
+       target="_blank"
+       rel="noopener">
+        Acessar projeto
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+            </div>
+
+            <dialog>
+                <div class="conteudo">
+
+                    <button class="fechar" aria-label="Fechar">✕</button>
+
+                    <h2>Spotify - Aplicativo de Musica</h2>
+
+                    <div class="tags">
+                        <span>Figma</span>
+                    </div>
+
+                    <div class="cols">
+
+                        <div>
+                            <h3>Objetivo</h3>
+
+                            <p>
+                                Adaptar o aplicativo do Spotify, trabalhando a apresentação
+                                das informações e a organização visual
+                                de um aplicativo.
+                            </p>
+
+                            <h3>Tecnologias utilizadas</h3>
+
+                            <p>
+                                Utilizei as ferramentas do Figma para desenvolver esse prototipo para as aulas de AD. 
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Imagens do projeto</h3>
+
+                            <div class="prints altas">
+                                <img src="imgs/inicio-spoti.png" alt="Tela inicial">
+                                <img src="imgs/musicas-spoti.png" alt="musicas">
+                                <img src="imgs/pesquisar-spoti.png" alt="pesquisar">
+                                <img src="imgs/musica-spoti.png" alt="musica">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <details>
+                        <summary>Descrição da experiência</summary>
+
+                        <h4>O que aprendi?</h4>
+                        <p>
+                            Aprendi a desenvolver interfaces para
+                            aplicativos, trabalhar com componentes,
+                            navegação entre telas e organização
+                            de arquivos em um projeto React Native.
+                        </p>
+
+                        <h4>Quais dificuldades encontrei?</h4>
+                        <p>
+                            Organizar a estrutura do aplicativo,
+                            conectar as telas e fazer as funcionalidades
+                            funcionarem corretamente.
+                        </p>
+
+                        <h4>Como resolvi os problemas?</h4>
+                        <p>
+                            Dividindo o projeto em partes menores,
+                            testando cada funcionalidade e corrigindo
+                            os erros durante o desenvolvimento.
+                        </p>
+                    </details>
+
+                </div>
+            </dialog>
+        </article>
+
+
+    </main>
+
+    <footer class="rodape" id="contato">
+
+        <p>Gostou de conhecer meus projetos?</p>
+
+        <a class="btn repo" href="https://github.com/amanda1507" target="_blank" rel="noopener">
+            Acesse meu GitHub
+        </a>
+
+        <p class="autora">
+            Amanda Paula Marcelino Nunes ·
+            Técnico em Informática para Internet ·
+            Etec Antônio Furlan · Barueri/SP
+        </p>
+
+    </footer>
+
+    <dialog class="zoom" id="zoom">
+
+        <button class="zfechar" aria-label="Fechar">✕</button>
+
+        <img alt="Imagem ampliada do projeto">
+
+    </dialog>
+
+</body>
+
+</html>
